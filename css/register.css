@@ -1,0 +1,405 @@
+/* =========================
+   1. ROOT & GLOBAL
+========================= */
+
+:root {
+  --bg: #f8f1e7;
+  --surface: #fffdf9;
+
+  --primary: #9b6b43;
+  --primary-hover: #79502f;
+
+  --heading: #493323;
+  --text: #75675b;
+
+  --secondary: #d9bfa3;
+  --border: #e8dccb;
+
+  --font-heading: "Playfair Display", serif;
+  --font-body: "DM Sans", sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  font-family: var(--font-body);
+  background: var(--bg);
+  color: var(--heading);
+}
+
+/* =========================
+   2. AUTH PAGE
+========================= */
+
+.auth-page {
+  min-height: 100vh;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 40px 20px;
+}
+
+/* =========================
+   3. AUTH CARD
+========================= */
+
+.auth-card {
+  width: 100%;
+  max-width: 440px;
+
+  background: var(--surface);
+
+  padding: 35px 40px;
+
+  border: 1px solid var(--border);
+  border-radius: 16px;
+
+  box-shadow: 0 15px 45px rgba(73, 51, 35, 0.06);
+}
+
+/* =========================
+   4. BRAND
+========================= */
+
+.brand {
+  display: block;
+
+  text-align: center;
+
+  color: var(--heading);
+  font-family: var(--font-heading);
+
+  font-size: 30px;
+  font-weight: 700;
+
+  text-decoration: none;
+}
+
+.brand span {
+  color: var(--primary);
+}
+
+.brand-tagline {
+  text-align: center;
+
+  color: var(--text);
+  font-size: 12px;
+
+  margin-top: 5px;
+  margin-bottom: 25px;
+}
+
+/* =========================
+   5. IMAGE
+========================= */
+
+.auth-image {
+  width: 100%;
+  height: 150px;
+
+  overflow: hidden;
+  border-radius: 10px;
+
+  margin-bottom: 28px;
+}
+
+.auth-image img {
+  width: 100%;
+  height: 100%;
+
+  display: block;
+  object-fit: cover;
+
+  transition: transform 0.4s;
+}
+
+.auth-image:hover img {
+  transform: scale(1.04);
+}
+
+/* =========================
+   6. FORM HEADING
+========================= */
+
+.auth-heading {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.auth-heading h1 {
+  font-family: var(--font-heading);
+  font-size: 28px;
+  font-weight: 600;
+
+  color: var(--heading);
+  margin-bottom: 8px;
+}
+
+.auth-heading p {
+  color: var(--text);
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* =========================
+   6.5 ALERTS
+========================= */
+
+.auth-alert {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 14px;
+  border-radius: 8px;
+  font-size: 13px;
+  line-height: 1.45;
+  margin-bottom: 18px;
+}
+
+.auth-alert-error {
+  background: #fdf0ed;
+  border: 1px solid #f1c4bc;
+  color: #9b2c2c;
+}
+
+.auth-alert-success {
+  background: #eef7f0;
+  border: 1px solid #b9dfc3;
+  color: #276749;
+}
+
+/* =========================
+   7. FORM
+========================= */
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.form-group label {
+  color: var(--heading);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* INPUT WRAPPER */
+
+.input-wrapper {
+  width: 100%;
+  height: 48px;
+
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  padding: 0 14px;
+
+  background: var(--surface);
+  border: 1px solid var(--border);
+
+  border-radius: 7px;
+
+  transition: 0.3s;
+}
+
+.input-wrapper > i {
+  color: var(--text);
+  font-size: 14px;
+}
+
+.input-wrapper:focus-within {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(155, 107, 67, 0.1);
+}
+
+.input-wrapper input {
+  width: 100%;
+  height: 100%;
+
+  border: none;
+  outline: none;
+
+  background: transparent;
+
+  color: var(--heading);
+  font-family: var(--font-body);
+  font-size: 13px;
+}
+
+.input-wrapper input::placeholder {
+  color: #b7aa9b;
+}
+
+/* PASSWORD TOGGLE */
+
+.toggle-password {
+  background: none;
+  border: none;
+
+  color: var(--text);
+  font-size: 14px;
+
+  cursor: pointer;
+  padding: 5px;
+}
+
+/* =========================
+   8. FORM OPTIONS
+========================= */
+
+.label-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.forgot-password {
+  color: var(--primary);
+  font-size: 11px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.forgot-password:hover {
+  color: var(--primary-hover);
+}
+
+.form-options {
+  margin-top: -5px;
+}
+
+.remember-me {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+
+  color: var(--text);
+  font-size: 12px;
+
+  cursor: pointer;
+}
+
+.remember-me input {
+  width: 15px;
+  height: 15px;
+
+  accent-color: var(--primary);
+  cursor: pointer;
+}
+
+/* =========================
+   9. SUBMIT BUTTON
+========================= */
+
+.submit-button {
+  width: 100%;
+  height: 49px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+
+  background: var(--primary);
+  color: white;
+
+  border: none;
+  border-radius: 7px;
+
+  font-family: var(--font-body);
+  font-size: 13px;
+  font-weight: 600;
+
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.submit-button:hover {
+  background: var(--primary-hover);
+  transform: translateY(-2px);
+}
+
+/* =========================
+   10. AUTH SWITCH
+========================= */
+
+.auth-switch {
+  text-align: center;
+  margin-top: 25px;
+}
+
+.auth-switch p {
+  color: var(--text);
+  font-size: 12px;
+}
+
+.auth-switch a {
+  color: var(--primary);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.auth-switch a:hover {
+  color: var(--primary-hover);
+}
+
+/* =========================
+   11. FOOTER
+========================= */
+
+.auth-footer {
+  border-top: 1px solid var(--border);
+
+  margin-top: 28px;
+  padding-top: 20px;
+
+  text-align: center;
+}
+
+.auth-footer p {
+  color: var(--text);
+  font-size: 10px;
+}
+
+/* =========================
+   12. RESPONSIVE
+========================= */
+
+@media (max-width: 480px) {
+  .auth-page {
+    padding: 20px 14px;
+    align-items: flex-start;
+  }
+
+  .auth-card {
+    padding: 28px 22px;
+    border-radius: 12px;
+  }
+
+  .brand {
+    font-size: 27px;
+  }
+
+  .auth-heading h1 {
+    font-size: 25px;
+  }
+
+  .auth-image {
+    height: 130px;
+  }
+}
